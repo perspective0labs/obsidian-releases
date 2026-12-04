@@ -34116,5 +34116,26 @@
     "author": "Andrea Grandi",
     "description": "Sync meeting transcripts, notes, and AI summaries from MacParakeet and Fellow into your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "andreagrandi/obsidian-meeting-notes-sync"
+  },
+  {
+    "id": "obsidian-google-workspace",
+    "name": "Google Workspace",
+    "author": "perspective0labs",
+    "description": "Google Workspace integration: Drive, Chat, Docs, Sheets, and NotebookLM panels inside Obsidian.",
+    "repo": "perspective0labs/obsidian-google-workspace"
+  },
+  {
+    "id": "obsidian-google-chat",
+    "name": "Google Chat",
+    "author": "perspective0labs",
+    "description": "Native Google Chat client — spaces, messages, and replies inside Obsidian.",
+    "repo": "perspective0labs/obsidian-google-chat"
+  },
+  {
+    "id": "claude-desktop-mirror",
+    "name": "Claude Desktop Mirror",
+    "author": "perspective0labs",
+    "description": "Full Claude Desktop experience inside Obsidian — chat, co-work, code, and vault tools.",
+    "repo": "perspective0labs/obsidian-claude-desktop"
   }
 ]
